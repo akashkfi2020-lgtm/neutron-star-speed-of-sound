@@ -1,0 +1,12 @@
+# Ignore specific files
+Background.pdf
+Base Paper.pdf
+LLM_prompts.md
+
+# Ignore entire folders
+
+
+# Ignore specific file types
+*.csv
+
+# Ignore files inside any directory
